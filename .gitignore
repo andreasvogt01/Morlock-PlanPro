@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.vscode/
+.idea/
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+exports/*
+!exports/.gitkeep
+projects/*
+!projects/.gitkeep
+*.log
+Thumbs.db
+.DS_Store

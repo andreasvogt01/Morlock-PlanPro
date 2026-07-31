@@ -1,0 +1,22 @@
+MORLOCK PLANPRO V0.4.0
+
+1. ZIP entpacken.
+2. Kompletten Ordner in VS Code öffnen.
+3. Terminal öffnen.
+4. python -m venv .venv
+5. .\.venv\Scripts\Activate.ps1
+6. pip install -r requirements.txt
+7. python .\start.py
+
+TEST:
+- Neues Projekt anlegen
+- Räume hinzufügen
+- Firmeneinstellungen öffnen
+- Logo prüfen
+- Kundenmappe erstellen
+- Die PDF liegt im Ordner exports
+
+HINWEIS:
+Die Datenbank aus v0.3.0 kann übernommen werden:
+data\morlock_planpro.sqlite3
+Beim ersten Start werden die neuen Tabellen automatisch ergänzt.
