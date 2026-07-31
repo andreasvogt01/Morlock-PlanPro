@@ -15,3 +15,8 @@ projects/*
 *.log
 Thumbs.db
 .DS_Store
+
+logs/*
+!logs/.gitkeep
+backups/*
+!backups/.gitkeep
