@@ -89,3 +89,14 @@ class RoomService:
                 "DELETE FROM rooms WHERE id = ?",
                 (room_id,),
             )
+    @staticmethod
+    def update_heating_load(room_id: int, heating_load_w: float) -> None:
+        with get_connection() as connection:
+            connection.execute(
+                """
+                UPDATE rooms
+                SET heating_load_w = ?
+                WHERE id = ?
+                """,
+                (heating_load_w, room_id),
+            )

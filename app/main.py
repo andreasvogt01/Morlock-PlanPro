@@ -2,12 +2,12 @@ import sys
 
 from PySide6.QtWidgets import QApplication
 
-from app.database.connection import initialize_database
+from app.database.migrations import run_migrations
 from app.ui.main_window import MainWindow
 
 
 def main() -> None:
-    initialize_database()
+    run_migrations()
 
     app = QApplication(sys.argv)
     app.setApplicationName("Morlock PlanPro")
